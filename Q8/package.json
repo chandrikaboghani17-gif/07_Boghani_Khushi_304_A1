@@ -1,0 +1,16 @@
+{
+  "name": "q8",
+  "version": "1.0.0",
+  "description": "NodeJS package scripts practical",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js",
+    "hello": "echo Hello from user defined script",
+    "info": "echo Q8 NodeJS Practical",
+    "runserver": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

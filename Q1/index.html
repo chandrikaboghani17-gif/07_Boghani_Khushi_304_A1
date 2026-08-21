@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NodeJS AJAX Example</title>
+</head>
+<body>
+
+    <h1>NodeJS AJAX Application</h1>
+
+    <button onclick="getHello()">Call /gethello</button>
+
+    <h2 id="result"></h2>
+
+    <script>
+        function getHello() {
+            fetch("/gethello")
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById("result").innerText = data;
+                })
+                .catch(error => {
+                    console.error("Error:", error);
+                });
+        }
+    </script>
+
+</body>
+</html>
